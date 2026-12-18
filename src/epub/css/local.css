@@ -6,6 +6,15 @@ table{
 	font-variant-numeric: tabular-nums;
 	margin: 1em auto;
 }
+
+table td,
+table th{
+	padding: .25em;
+}
+
+table tbody td:nth-child(5){
+	text-align: right;
+}
 /* end cougar table css */
 
 /* begin figure css */
