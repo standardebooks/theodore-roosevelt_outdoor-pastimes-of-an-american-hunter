@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter</dc:identifier>
 		<dc:date>1900-01-01T00:00:00Z</dc:date>
@@ -39,7 +39,7 @@
 		<meta property="term" refines="#subject-2">sh2008105948</meta>
 		<meta property="schema:genre">Memoir</meta>
 		<meta property="schema:abstract">President Roosevelt reminisces about his hunting expeditions throughout the Rocky Mountains and the Midwest in search of bears, coyotes, wapiti and other big game.</meta>
-		<dc:description id="description">
+		<dc:description>
 			&lt;p&gt;President &lt;a href="https://standardebooks.org/ebooks/theodore-roosevelt"&gt;Theodore Roosevelt&lt;/a&gt; documents his trips throughout the Rocky Mountains and the Midwest, hunting various animals, including bears, mountain sheep, mule deer and wapiti. Throughout, he provides his opinions of hunting and outdoorsmanship and their role in conservation.&lt;/p&gt;
 			&lt;p&gt;He describes in great detail his trips to Yellowstone, his bird watching at home and at the Whitehouse, and provides a detailed bibliography of books on hunting and nature. In his own words it is easy to appreciate how President Roosevelt loved both the thrill of the chase, the scientific study of animals and nature as well as conservation itself.&lt;/p&gt;
 		</dc:description>
