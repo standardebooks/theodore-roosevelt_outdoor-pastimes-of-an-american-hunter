@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:date>2026-12-18T19:00:10Z</dc:date>
+		<meta property="dcterms:modified">2026-12-18T19:00:10Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
@@ -38,16 +38,15 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008105948</meta>
 		<meta property="schema:genre">Memoir</meta>
-		<meta property="schema:abstract">President Roosevelt reminisces about his hunting expeditions throughout the Rocky Mountains and the Midwest in search of bears, coyotes, wapiti and other big game.</meta>
+		<meta property="schema:abstract">US President Theodore Roosevelt reminisces about his hunting expeditions throughout the Rocky Mountains and the Midwest in search of bears, coyotes, wapiti and other big game.</meta>
 		<dc:description>
-			&lt;p&gt;President &lt;a href="https://standardebooks.org/ebooks/theodore-roosevelt"&gt;Theodore Roosevelt&lt;/a&gt; documents his trips throughout the Rocky Mountains and the Midwest, hunting various animals, including bears, mountain sheep, mule deer and wapiti. Throughout, he provides his opinions of hunting and outdoorsmanship and their role in conservation.&lt;/p&gt;
-			&lt;p&gt;He describes in great detail his trips to Yellowstone, his bird watching at home and at the Whitehouse, and provides a detailed bibliography of books on hunting and nature. In his own words it is easy to appreciate how President Roosevelt loved both the thrill of the chase, the scientific study of animals and nature as well as conservation itself.&lt;/p&gt;
+			&lt;p&gt;US President &lt;a href="https://standardebooks.org/ebooks/theodore-roosevelt"&gt;Theodore Roosevelt&lt;/a&gt; documents his trips throughout the Rocky Mountains and the Midwest, hunting various animals, including bears, mountain sheep, mule deer and wapiti. He describes in great detail his trips to Yellowstone, his bird watching at home and at the White House, and provides a detailed bibliography of books on hunting and nature. Roosevelt’s prose makes it easy to appreciate how much he loved the thrill of the chase, the scientific study of animals and nature, and conservation itself. Throughout, he shares his opinions of hunting and outdoorsmanship and their role in conservation.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/61935</dc:source>
 		<dc:source>https://archive.org/details/outdoorpastimeso0000roosrich</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<meta property="schema:wordCount">121897</meta>
+		<meta property="schema:educationalLevel">61.29</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/theodore-roosevelt_outdoor-pastimes-of-an-american-hunter" refines="#vcs-repository" rel="schema:codeRepository"/>
@@ -74,7 +73,7 @@
 		<link href="https://www.pgdp.net/" refines="#transcriber-2" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Daniel K. Lyons</dc:contributor>
-		<meta property="file-as" refines="#producer-1">Lyons, Daniel K</meta>
+		<meta property="file-as" refines="#producer-1">Lyons, Daniel K.</meta>
 		<link href="https://www.storytotell.org/" refines="#producer-1" rel="schema:url"/>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
@@ -83,6 +82,10 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">wat</meta>
+		<dc:contributor id="producer-2">Weijia Cheng</dc:contributor>
+		<meta property="file-as" refines="#producer-2">Cheng, Weijia</meta>
+		<link href="https://weijiarhymeswith.asia/" refines="#producer-2" rel="schema:url"/>
+		<meta property="role" refines="#producer-2" scheme="marc:relators">pfr</meta>
 	</metadata>
 	<manifest>
 		<item href="css/core.css" id="core.css" media-type="text/css"/>
